@@ -1,0 +1,23 @@
+{
+  "users": [],
+  "questions": [
+    {
+      "question": "What is Python?",
+      "options": ["Language", "Snake", "Car", "Game"],
+      "answer": "Language",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is OOP?",
+      "options": ["Concept", "Tool", "Language", "OS"],
+      "answer": "Concept",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is polymorphism?",
+      "options": ["OOP feature", "Loop", "Variable", "Class"],
+      "answer": "OOP feature",
+      "difficulty": "hard"
+    }
+  ]
+}
